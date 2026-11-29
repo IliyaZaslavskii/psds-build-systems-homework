@@ -106,6 +106,7 @@ fi
 WORKDIR="${PWD}"
 CONAN_HOME="${WORKDIR}/.conan2/"
 docker run \
+  --user root \
   --rm \
   ${TTY_FLAG} \
   -v "${PWD}:${WORKDIR}" \
