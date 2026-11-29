@@ -1,4 +1,4 @@
-FROM debian:trixie-20261104-slim
+FROM dh-mirror.gitverse.ru/library/debian:trixie-20261104-slim
 
 ARG IMAGE_CONAN_VENV
 ARG IMAGE_USER
